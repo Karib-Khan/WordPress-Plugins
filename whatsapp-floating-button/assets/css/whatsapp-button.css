@@ -1,0 +1,78 @@
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 28px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    z-index: 999999;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-bottom-right {
+    bottom: 20px;
+    right: 20px;
+}
+
+.whatsapp-bottom-left {
+    bottom: 20px;
+    left: 20px;
+}
+
+.whatsapp-top-right {
+    top: 20px;
+    right: 20px;
+}
+
+.whatsapp-top-left {
+    top: 20px;
+    left: 20px;
+}
+
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Dynamic styles will be added via JavaScript */
+
+.bounce-effect {
+    animation: bounce 1s infinite;
+}
+
+.pulse-effect {
+    animation: pulse 1s infinite;
+}
